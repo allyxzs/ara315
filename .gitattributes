@@ -1,0 +1,4 @@
+# Garante que o GitHub detecte a linguagem do projeto.
+# Arquivos Go contam como Go, mesmo em subpastas.
+*.go linguist-language=Go
+*.go linguist-detectable=true
